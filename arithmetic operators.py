@@ -1,0 +1,19 @@
+# arithmetic operators:arithmetic operators are mathematical operators that are used to perform addition(+),subtraction(-),multiplication(*),division(/),floar division(//),modulo division(%),power of(**).
+# a=int(input())
+# b=int(input())
+# print(a+b)
+# print(a-b)
+# print(a*b)
+# print(a/b)
+# print(a//b)
+# print(a%b)
+# print(a**b)
+# input:20  
+# 5
+# output:25
+# 15
+# 100
+# 4.0
+# 4
+# 0
+# 3200000
